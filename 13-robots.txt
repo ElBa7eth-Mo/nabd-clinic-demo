@@ -1,0 +1,4 @@
+# Demo build of a design concept, not a real clinic.
+# Kept out of search engines on purpose.
+User-agent: *
+Disallow: /
